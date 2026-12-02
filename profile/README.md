@@ -19,3 +19,14 @@ Como um projeto tecnológico e científico de evolução contínua, novos módul
 -   **UX / UI Design:** Figma & Meta Horizon OS UI Set
     
 -   **Plataforma VR / Hardware:** Meta Quest 3 (OpenXR / Meta XR SDK)
+    
+## 🧭 Como nos Organizamos no GitHub
+
+Para manter nosso desenvolvimento fluido, transparente e colaborativo, utilizamos os recursos nativos da organização:
+
+-   📋 [**Projects**](https://github.com/SpaceCVTDevelopets/SpaceCVT/projects)**:** Nosso quadro de tarefas (Kanban). É por lá que acompanhamos os _bugs_ a serem corrigidos, ideias de novas _features_ e atribuições de trabalho.
+    
+-   💬 [**Discussions**](https://github.com/orgs/SpaceCVTDevelopets/discussions)**:** Nosso fórum interno de ideias! Use este espaço para propor melhorias, tirar dúvidas de arquitetura/código, compartilhar aprendizados sobre Unity/VR ou avisar a equipe sobre atualizações importantes.
+    
+-   📦 [**Repositórios**](https://github.com/orgs/SpaceCVTDevelopets/repositories)**:** Aqui você encontrará o código-fonte da aplicação, projetos de documentação, protótipos de testes e materiais de apoio.
+    

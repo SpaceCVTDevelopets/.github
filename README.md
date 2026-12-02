@@ -1,19 +1,26 @@
-# 🌐 Repositório `.github`
+# 📁 Repositório `.github`
 
-Bem-vindo ao repositório especial de configuração pública da nossa organização!
+Bem-vindo ao repositório especial de configuração e documentação interna da nossa organização!
 
-Este repositório tem como **única finalidade** hospedar e exibir a página pública de apresentação da organização no GitHub para visitantes e colaboradores externos.
+Este repositório tem como objetivo centralizar a apresentação da nossa comunidade no GitHub e reunir documentos gerais de apoio em um único lugar de fácil acesso.
 
 ---
 
 ## 🎯 Para que serve este repositório?
 
-### Vitrine Pública da Organização (`profile/README.md`)
-O arquivo localizado em `profile/README.md` é um recurso nativo do GitHub para organizações: tudo o que estiver escrito nele é **exibido automaticamente na página inicial pública da organização** para qualquer pessoa que acessar o nosso perfil.
+### 1. Página Inicial da Comunidade (`profile/README.md`)
 
-Ele funciona como o nosso cartão de visitas oficial, apresentando quem somos, nossos projetos principais e nossos canais de contato.
+O arquivo localizado em `profile/README.md` é um recurso especial do GitHub: tudo o que estiver escrito nele é **exibido automaticamente na página inicial da organização** para os membros da comunidade. É o nosso cartão de boas-vindas, mural de avisos e guia rápido de navegação.
 
-> **Nota:** Este repositório não armazena códigos-fonte, assets ou documentos internos — sua função é exclusivamente expor o `profile/README.md` público.
+### 2. Central de Documentos (`/docs`)
+
+A pasta `/docs` funciona como um repositório centralizado para consulta rápida de materiais administrativos, organizacionais e de apoio às tarefas do dia a dia — especialmente documentos vinculados ao nosso **GitHub Projects**.
+
+Nessa pasta, armazenamos arquivos em diversos formatos de texto (`.md`, `.pdf`, `.docx`, entre outros), tais como:
+
+- 🗂️ **Padrões e estruturas de pastas** dos projetos da organização;
+- 📋 **READMEs e guias** dos quadros e fluxos do _GitHub Projects_;
+- 📄 **Documentos gerais da comunidade**, atas, manuais e diretrizes internas.
 
 ---
 
@@ -22,5 +29,14 @@ Ele funciona como o nosso cartão de visitas oficial, apresentando quem somos, n
 ```text
 .github/
 ├── profile/
-│   └── README.md        # Conteúdo exibido publicamente na página inicial da organização
-└── README.md            # Este arquivo (explicação sobre o propósito do repositório)
+│   └── README.md       # Conteúdo exibido na página inicial da organização
+├── docs/               # Documentos gerais, guias do GitHub Projects (.md, .pdf, .docx, etc.)
+└── README.md           # Este arquivo (explicação sobre o propósito do repositório)
+```
+
+---
+
+## 💡 Boas Práticas de Uso
+
+- **Mantenha a organização:** Ao adicionar novos arquivos em `/docs`, utilize nomes claros e descritivos (ex.: `estrutura-de-pastas.md` ou `guia-github-project.pdf`).
+- **Atualize a vitrine:** Sempre que houver novidades importantes para os membros, lembre-se de atualizar o `profile/README.md`.
